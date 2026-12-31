@@ -15,7 +15,7 @@
     "dotenv": "^18.0.9",
     "escape-html": "^1.0.3",
     "express": "^5.2.1",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "millify": "^6.1.0",
     "node-base64-image": "^3.0.0",
     "sharp": "^0.35.4",
